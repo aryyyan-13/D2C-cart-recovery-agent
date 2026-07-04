@@ -1,0 +1,15 @@
+Flask==3.1.*
+gunicorn==23.*
+psycopg2-binary==2.9.*
+redis==5.*
+SQLAlchemy==2.0.*
+python-dotenv==1.1.*
+pydantic==2.*
+requests==2.*
+langchain==0.3.*
+langchain-openai==0.3.*
+langchain-community==0.3.*
+celery[redis]==5.*
+flask-cors==5.*
+flower==2.*
+Pillow>=10.0
